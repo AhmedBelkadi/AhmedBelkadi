@@ -3,10 +3,12 @@
 <h2 align="center">Software Engineer | Nextjs and Spring Boot Developer</h2>
 <br>
 
-
+<p align="center">
+  Full-stack developer with hands-on experience across 4 internships, building production apps with Next.js, Spring Boot, and Laravel.
+</p>
 
   <p>
-    <a href="">
+    <a href="https://github.com/AhmedBelkadi/AhmedBelkadi/blob/main/CV_Ahmed_Belkadi_public.pdf">
       <img src="https://img.shields.io/badge/My CV-004520?style=flat-square&logo=googledrive&logoColor=white" style="height:32px; object-fit:contain;"/></a> &nbsp;
     <a href="">
       <img src="https://img.shields.io/badge/My Portfolio-00307A?style=flat-square&logo=linkfire&logoColor=white" style="height:32px; object-fit:contain;"/></a>
@@ -37,8 +39,4 @@
   <p align="left">
     <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AhmedBelkadi&layout=compact&langs_count=6&theme=highcontrast" height="125"/> &nbsp;
     <img src="https://streak-stats.demolab.com/?user=AhmedBelkadi&theme=highcontrast" height="125"/>
-  </p>
-
-  <p align="left">
-    <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
   </p>
