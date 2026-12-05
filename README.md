@@ -56,13 +56,3 @@
     <img src="assets/card-ticket-managment-app-dark.svg" alt="Ticket Management" width="49%"/>
   </picture></a>
 </p>
-
-<h3 align="center">Activity</h3>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-    <img src="assets/activity-dark.svg" alt="Contribution grid, last 12 months" width="100%"/>
-  </picture>
-</p>
