@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-label="Ahmed Belkadi, full-stack developer">
+<defs>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="10" stroke="#1a1a1a" stroke-width="2"/></pattern>
+</defs>
+<rect width="1000" height="300" fill="#0b0b0b"/>
+<rect width="1000" height="300" fill="url(#hatch)"/>
+<rect x="0.5" y="0.5" width="999" height="299" fill="none" stroke="#2a2a2a"/>
+<g font-family="'Courier New',Courier,monospace" fill="#f2f2f2">
+<text x="48" y="70" font-size="14" letter-spacing="4" fill="#9a9a9a">FULL-STACK DEVELOPER / ENSA AGADIR / 2027</text>
+<text x="48" y="150" font-size="66" font-weight="700" letter-spacing="3">AHMED</text>
+<text x="48" y="220" font-size="66" font-weight="700" letter-spacing="3">BELKADI<tspan fill="#9a9a9a">_</tspan>
+<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.49;0.5;0.99;1" dur="1.2s" repeatCount="indefinite"/>
+</text>
+<text x="48" y="260" font-size="13" letter-spacing="3" fill="#9a9a9a">NEXT.JS / SPRING BOOT / LARAVEL / DOCKER</text>
+</g>
+<g fill="none" stroke="#f2f2f2" stroke-width="1.3" stroke-linejoin="round" transform="translate(690 40)">
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
+<polygon points="110,10 190,56 190,146 110,192 30,146 30,56"/>
+<polyline points="30,56 110,102 190,56"/>
+<line x1="110" y1="102" x2="110" y2="192"/>
+<polygon points="110,10 145,76 110,102 75,76" stroke="#9a9a9a"/>
+<polygon points="110,192 145,126 110,102 75,126" stroke="#9a9a9a"/>
+</g>
+<g stroke="#9a9a9a">
+<animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="4s" repeatCount="indefinite"/>
+<polygon points="0,190 30,174 60,190 30,206"/>
+<polyline points="0,190 0,222 30,238 60,222 60,190"/><line x1="30" y1="206" x2="30" y2="238"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="6s" repeatCount="indefinite"/>
+<polygon points="215,170 240,158 265,170 240,182"/>
+<polyline points="215,170 215,196 240,208 265,196 265,170"/><line x1="240" y1="182" x2="240" y2="208"/>
+</g>
+</g>
+</svg>

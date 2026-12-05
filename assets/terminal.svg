@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 290" width="1000" height="290" role="img" aria-label="Terminal: whoami, stack, experience, status">
+<defs>
+<clipPath id="c1"><rect x="40" y="60" width="0" height="30"><animate attributeName="width" from="0" to="900" begin="0.4s" dur="0.9s" fill="freeze"/></rect></clipPath>
+<clipPath id="c2"><rect x="40" y="100" width="0" height="30"><animate attributeName="width" from="0" to="900" begin="2.2s" dur="1.6s" fill="freeze"/></rect></clipPath>
+<clipPath id="c3"><rect x="40" y="140" width="0" height="30"><animate attributeName="width" from="0" to="900" begin="4.6s" dur="1.6s" fill="freeze"/></rect></clipPath>
+<clipPath id="c4"><rect x="40" y="180" width="0" height="30"><animate attributeName="width" from="0" to="900" begin="7s" dur="1.6s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="1000" height="290" fill="#0e0e0e"/>
+<rect x="0.5" y="0.5" width="999" height="289" fill="none" stroke="#2a2a2a"/>
+<line x1="0" y1="36" x2="1000" y2="36" stroke="#2a2a2a"/>
+<circle cx="24" cy="18" r="5" fill="#2a2a2a"/><circle cx="44" cy="18" r="5" fill="#2a2a2a"/><circle cx="64" cy="18" r="5" fill="#2a2a2a"/>
+<g font-family="'Courier New',Courier,monospace" font-size="17" fill="#f2f2f2">
+<text x="900" y="23" font-size="12" fill="#9a9a9a" letter-spacing="2">ab@portfolio</text>
+<g clip-path="url(#c1)"><text x="40" y="82"><tspan fill="#9a9a9a">$</tspan> whoami</text></g>
+<g clip-path="url(#c2)"><text x="40" y="122"><tspan fill="#9a9a9a">&gt;</tspan> Ahmed Belkadi, software engineering student</text></g>
+<g clip-path="url(#c3)"><text x="40" y="162"><tspan fill="#9a9a9a">&gt;</tspan> 4 internships: NTT DATA, Arinass, UDIS, OCP</text></g>
+<g clip-path="url(#c4)"><text x="40" y="202"><tspan fill="#9a9a9a">&gt;</tspan> clean architecture, JWT/RBAC, Docker-first</text></g>
+<text x="40" y="250"><tspan fill="#9a9a9a">$</tspan> <tspan>open to internships and junior roles</tspan><tspan fill="#f2f2f2">_</tspan>
+<animate attributeName="opacity" values="0;0;1" keyTimes="0;0.95;1" dur="9s" fill="freeze"/></text>
+</g>
+</svg>
