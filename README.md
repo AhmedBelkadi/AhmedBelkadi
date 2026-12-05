@@ -10,7 +10,7 @@
   <a href="https://github.com/AhmedBelkadi/AhmedBelkadi/blob/main/CV_Ahmed_Belkadi_public.pdf"><img src="https://img.shields.io/badge/CV-DOWNLOAD-2f81f7?style=for-the-badge" alt="CV"/></a>
   <a href="mailto:ahmad.belkadi12@gmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-2f81f7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/ahmed-belkadi-17125726a/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2f81f7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <img src="https://img.shields.io/badge/PORTFOLIO-COMING%20SOON-6e7681?style=for-the-badge" alt="Portfolio coming soon"/>
+  <a href="https://ahmedbelkadi.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-2f81f7?style=for-the-badge" alt="Portfolio"/></a>
 </p>
 
 <p align="center">
