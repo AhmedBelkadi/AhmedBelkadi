@@ -21,10 +21,23 @@
   </picture>
 </p>
 
+<h3 align="center">About</h3>
+
+<p align="center">
+  Software engineering student at ENSA Agadir (class of 2027), with a DUT in Computer Engineering from EST Essaouira.<br/>
+  I build full-stack web applications with Java and Spring Boot, TypeScript with Next.js and Angular, and PHP with Laravel.<br/>
+  Four internships so far: a legacy PHP migration, a client product built end to end, and an enterprise Angular and Spring Boot codebase.<br/>
+  Languages: Arabic (native), French and English (fluent).
+</p>
+
 <h3 align="center">Tech stack</h3>
 
 <p align="center">
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=spring,nextjs,laravel,ts,js,php,postgres,docker,tailwind,git,postman,html,css" alt="Tech stack"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+    <img src="assets/stack-dark.svg" alt="Tech stack: Java, TypeScript, JavaScript, PHP, Spring Boot, Laravel, Next.js, React, Angular, Tailwind CSS, PostgreSQL, MySQL, Docker, Git" width="100%"/>
+  </picture>
 </p>
 
 <h3 align="center">Selected work</h3>
